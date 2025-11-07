@@ -1,0 +1,19 @@
+[project]
+name = 'AI-License-Hub'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.AI-Model-Ecosystem]
+path = 'contracts/AI-Model-Ecosystem.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
